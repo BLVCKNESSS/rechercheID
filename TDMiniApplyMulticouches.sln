@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 14
+VisualStudioVersion = 14.0.25420.1
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TDMiniApplyMulticouches", "TDMiniApplyMulticouches\TDMiniApplyMulticouches.csproj", "{092B7B39-C8D8-45AB-B4F1-0E0E71468083}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DAL", "DAL\DAL.csproj", "{B89475D7-D60B-471A-A2E8-7CF564AE0BFE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BLL", "BLL\BLL.csproj", "{8A8DA304-744E-439A-BC22-E47DF164B48D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{092B7B39-C8D8-45AB-B4F1-0E0E71468083}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{092B7B39-C8D8-45AB-B4F1-0E0E71468083}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{092B7B39-C8D8-45AB-B4F1-0E0E71468083}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{092B7B39-C8D8-45AB-B4F1-0E0E71468083}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B89475D7-D60B-471A-A2E8-7CF564AE0BFE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B89475D7-D60B-471A-A2E8-7CF564AE0BFE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B89475D7-D60B-471A-A2E8-7CF564AE0BFE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B89475D7-D60B-471A-A2E8-7CF564AE0BFE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8A8DA304-744E-439A-BC22-E47DF164B48D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8A8DA304-744E-439A-BC22-E47DF164B48D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8A8DA304-744E-439A-BC22-E47DF164B48D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8A8DA304-744E-439A-BC22-E47DF164B48D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
